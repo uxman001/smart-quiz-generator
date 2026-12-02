@@ -1,0 +1,329 @@
+{
+  "attempts": [
+    {
+      "id": "att-1796228940528-2yhhq",
+      "quizId": "quiz-1796228913641-jrrxs",
+      "title": "Smart Adaptive Assessment: Python & Algorithms",
+      "mode": "exam",
+      "source": "bank",
+      "topics": [
+        "Python & Algorithms"
+      ],
+      "difficulty": "adaptive",
+      "totalQuestions": 12,
+      "correctCount": 4,
+      "incorrectCount": 8,
+      "skippedCount": 0,
+      "scorePercent": 33.3,
+      "passed": false,
+      "grade": "F",
+      "gradeLabel": "Needs Review",
+      "gradeTier": "review",
+      "timeLimitSeconds": 720,
+      "timeSpentSeconds": 27,
+      "avgSecondsPerQuestion": 2.3,
+      "timedOut": false,
+      "completedAt": "2026-12-02T16:29:00.528Z",
+      "topicBreakdown": [
+        {
+          "topic": "Python & Algorithms",
+          "total": 12,
+          "correct": 4,
+          "skipped": 0,
+          "accuracy": 33.3
+        }
+      ],
+      "difficultyBreakdown": [
+        {
+          "difficulty": "medium",
+          "total": 4,
+          "correct": 1,
+          "skipped": 0,
+          "accuracy": 25
+        },
+        {
+          "difficulty": "hard",
+          "total": 4,
+          "correct": 2,
+          "skipped": 0,
+          "accuracy": 50
+        },
+        {
+          "difficulty": "easy",
+          "total": 4,
+          "correct": 1,
+          "skipped": 0,
+          "accuracy": 25
+        }
+      ],
+      "review": [
+        {
+          "id": "py-08",
+          "topic": "Python & Algorithms",
+          "difficulty": "medium",
+          "question": "What is the worst-case time complexity of Merge Sort on an array of `n` elements?",
+          "options": [
+            "O(n)",
+            "O(log n)",
+            "O(n²)",
+            "O(n log n)"
+          ],
+          "correctIndex": 3,
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "Merge Sort consistently splits the array in half (log n levels) and merges in O(n) per level, guaranteeing O(n log n) even in the worst case—unlike Quicksort, whose worst case is O(n²).",
+          "tags": [
+            "sorting",
+            "complexity"
+          ]
+        },
+        {
+          "id": "py-06",
+          "topic": "Python & Algorithms",
+          "difficulty": "medium",
+          "question": "Which algorithm finds shortest paths from a single source in a weighted graph that may have negative edge weights (with no negative cycles)?",
+          "options": [
+            "Bellman-Ford algorithm",
+            "Breadth-First Search",
+            "Kruskal’s algorithm",
+            "Dijkstra’s algorithm"
+          ],
+          "correctIndex": 0,
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "Bellman-Ford relaxes all edges V-1 times, handling negative edge weights and detecting negative cycles. Dijkstra assumes non-negative weights, BFS assumes unweighted graphs, and Kruskal finds an MST.",
+          "tags": [
+            "graphs",
+            "shortest-path"
+          ]
+        },
+        {
+          "id": "py-10",
+          "topic": "Python & Algorithms",
+          "difficulty": "hard",
+          "question": "Which technique allows solving the 0/1 Knapsack problem in pseudo-polynomial time O(n · W) instead of exponential O(2ⁿ)?",
+          "options": [
+            "Binary search on weights",
+            "Dynamic programming over item index and remaining capacity",
+            "Topological sort",
+            "Greedy selection by value-to-weight ratio"
+          ],
+          "correctIndex": 1,
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "0/1 Knapsack has optimal substructure and overlapping subproblems. Tabulating `dp[i][w]` avoids recomputing identical `(index, capacity)` states. Greedy by ratio only works for Fractional Knapsack.",
+          "tags": [
+            "dynamic-programming",
+            "algorithms"
+          ]
+        },
+        {
+          "id": "py-11",
+          "topic": "Python & Algorithms",
+          "difficulty": "hard",
+          "question": "In Python, what is the purpose of `__slots__` on a class?",
+          "options": [
+            "To enforce strict static type checking at compile time",
+            "To replace the per-instance `__dict__` with fixed attribute storage, reducing memory overhead",
+            "To prevent subclasses from inheriting methods",
+            "To make all class methods asynchronous"
+          ],
+          "correctIndex": 1,
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "Defining `__slots__` tells Python not to allocate a dynamic `__dict__` for each instance, significantly lowering memory usage when creating millions of small objects.",
+          "tags": [
+            "python-internals",
+            "memory"
+          ]
+        },
+        {
+          "id": "py-04",
+          "topic": "Python & Algorithms",
+          "difficulty": "easy",
+          "question": "What does `with open(\"data.txt\") as f:` guarantee in Python?",
+          "options": [
+            "The file is automatically parsed as JSON",
+            "The file handle is automatically closed when exiting the block, even if an exception occurs",
+            "The file contents are loaded lazily line by line in reverse order",
+            "The file is locked across all computers on the network"
+          ],
+          "correctIndex": 1,
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "The `with` statement uses a context manager (`__enter__` / `__exit__`), ensuring deterministic cleanup and closing of the file descriptor even if an error is raised inside the block.",
+          "tags": [
+            "context-managers",
+            "io"
+          ]
+        },
+        {
+          "id": "py-05",
+          "topic": "Python & Algorithms",
+          "difficulty": "medium",
+          "question": "Why is `def append_item(item, bucket=[]):` considered an anti-pattern in Python?",
+          "options": [
+            "Empty lists evaluate to True in boolean contexts",
+            "Default mutable arguments are evaluated once at function definition time and shared across calls",
+            "It causes a SyntaxError in Python 3",
+            "Python lists cannot be passed as function arguments"
+          ],
+          "correctIndex": 1,
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "Default parameter values are bound once when `def` executes, not per call. Mutating `bucket` persists changes into future calls; the standard fix is `bucket=None` and `if bucket is None: bucket = []`.",
+          "tags": [
+            "gotchas",
+            "functions"
+          ]
+        },
+        {
+          "id": "py-09",
+          "topic": "Python & Algorithms",
+          "difficulty": "hard",
+          "question": "What does Python’s Global Interpreter Lock (GIL) primarily restrict in standard CPython?",
+          "options": [
+            "Performing asynchronous I/O with `asyncio`",
+            "Executing Python bytecode across multiple threads simultaneously within a single process",
+            "Running multiple OS processes simultaneously",
+            "Calling C extensions like NumPy"
+          ],
+          "correctIndex": 1,
+          "selectedIndex": 0,
+          "isCorrect": false,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "In CPython, the GIL ensures only one thread executes Python bytecode at a time per process. `multiprocessing` bypasses it with separate processes, and I/O or C extensions (like NumPy) often release the GIL.",
+          "tags": [
+            "concurrency",
+            "cpython"
+          ]
+        },
+        {
+          "id": "py-03",
+          "topic": "Python & Algorithms",
+          "difficulty": "easy",
+          "question": "Which traversal of a Binary Search Tree (BST) yields node values in non-decreasing sorted order?",
+          "options": [
+            "Breadth-first traversal",
+            "In-order traversal",
+            "Post-order traversal",
+            "Pre-order traversal"
+          ],
+          "correctIndex": 1,
+          "selectedIndex": 2,
+          "isCorrect": false,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "In-order traversal visits Left subtree -> Current node -> Right subtree. Because BSTs store smaller keys left and larger keys right, in-order visits keys in sorted order.",
+          "tags": [
+            "trees",
+            "traversal"
+          ]
+        },
+        {
+          "id": "py-02",
+          "topic": "Python & Algorithms",
+          "difficulty": "easy",
+          "question": "Which Python data type is ordered (since 3.7+), immutable, and allows duplicate elements?",
+          "options": [
+            "tuple",
+            "list",
+            "set",
+            "dict"
+          ],
+          "correctIndex": 0,
+          "selectedIndex": 1,
+          "isCorrect": false,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "A `tuple` is an ordered, immutable sequence that permits duplicate elements. `list` is mutable, `set` is unordered and disallows duplicates, and `dict` stores key-value pairs with unique keys.",
+          "tags": [
+            "data-structures",
+            "python-basics"
+          ]
+        },
+        {
+          "id": "py-01",
+          "topic": "Python & Algorithms",
+          "difficulty": "easy",
+          "question": "What is the average-case time complexity of looking up a key in a Python `dict`?",
+          "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(1)",
+            "O(log n)"
+          ],
+          "correctIndex": 2,
+          "selectedIndex": 1,
+          "isCorrect": false,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "Python dictionaries are implemented as hash tables, giving O(1) average-case time complexity for lookups, insertions, and deletions (and O(n) in pathological hash-collision cases).",
+          "tags": [
+            "complexity",
+            "hash-tables"
+          ]
+        },
+        {
+          "id": "py-12",
+          "topic": "Python & Algorithms",
+          "difficulty": "hard",
+          "question": "What is the amortized time complexity of `Find` and `Union` in a Disjoint Set Union (Union-Find) structure with both path compression and union by rank?",
+          "options": [
+            "O(√n)",
+            "O(α(n)) — inverse Ackermann function",
+            "O(1) strict worst-case",
+            "O(log n)"
+          ],
+          "correctIndex": 1,
+          "selectedIndex": 1,
+          "isCorrect": true,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "Combining path compression and union by rank yields O(α(n)) amortized time per operation, where α(n) grows so slowly it is ≤ 4 for any practical input size.",
+          "tags": [
+            "union-find",
+            "complexity"
+          ]
+        },
+        {
+          "id": "py-07",
+          "topic": "Python & Algorithms",
+          "difficulty": "medium",
+          "question": "What is the key advantage of a Python generator expression `(x * x for x in range(10**7))` over a list comprehension `[x * x for x in range(10**7)]`?",
+          "options": [
+            "Generators can be indexed randomly in O(1) time",
+            "Generators sort items automatically",
+            "Generators automatically parallelize across CPU cores",
+            "Generators yield items lazily one at a time, using O(1) memory instead of materializing all elements"
+          ],
+          "correctIndex": 3,
+          "selectedIndex": 1,
+          "isCorrect": false,
+          "isSkipped": false,
+          "isFlagged": false,
+          "explanation": "A generator computes each element on demand via `next()` and discards prior state, avoiding allocating a 10-million-element list in memory.",
+          "tags": [
+            "generators",
+            "memory"
+          ]
+        }
+      ]
+    }
+  ],
+  "customQuestions": [],
+  "savedQuizzes": []
+}

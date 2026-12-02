@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuizForge — Smart Quiz &amp; Assessment Generator</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand" id="brandHome" role="button" tabindex="0">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+              <path d="M2 17l10 5 10-5"></path>
+              <path d="M2 12l10 5 10-5"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title">QuizForge</div>
+            <div class="brand-subtitle">Smart Assessment Generator</div>
+          </div>
+        </div>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <button class="nav-btn active" data-view="generator" id="navGenerator">
+            <span>Create &amp; Launch</span>
+          </button>
+          <button class="nav-btn" data-view="runner" id="navRunner" hidden>
+            <span>Active Test</span>
+            <span class="nav-pill" id="navTimerPill">00:00</span>
+          </button>
+          <button class="nav-btn" data-view="results" id="navResults" hidden>
+            <span>Latest Score</span>
+          </button>
+          <button class="nav-btn" data-view="dashboard" id="navDashboard">
+            <span>Dashboard</span>
+            <span class="nav-count" id="navAttemptCount">0</span>
+          </button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button class="icon-btn" id="themeToggle" title="Toggle Light/Dark theme" aria-label="Toggle theme">
+            <span id="themeIcon">🌙</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section id="view-generator" class="view active" aria-label="Quiz Generator"></section>
+      <section id="view-runner" class="view" aria-label="Timed Quiz Runner" hidden></section>
+      <section id="view-results" class="view" aria-label="Instant Score &amp; Explanations" hidden></section>
+      <section id="view-dashboard" class="view" aria-label="Analytics Dashboard" hidden></section>
+    </main>
+  </div>
+
+  <div id="modalRoot" class="modal-backdrop" hidden></div>
+  <div id="toastRoot" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

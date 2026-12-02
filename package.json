@@ -1,0 +1,20 @@
+{
+  "name": "smart-quiz-generator",
+  "version": "1.0.0",
+  "description": "Smart Quiz & Assessment Generator with timed MCQ tests, instant scoring with explanations, and a persistent analytics dashboard.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "quiz",
+    "assessment",
+    "mcq",
+    "education",
+    "analytics",
+    "dashboard"
+  ],
+  "license": "MIT"
+}
